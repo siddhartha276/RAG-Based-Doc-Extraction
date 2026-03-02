@@ -1,6 +1,6 @@
 from pypdf import PdfReader
 
-file_path = r"C:\Users\santo\Documents\12210708_SiddharthaDhurve_NiCE_Offer.pdf"
+file_path = r"C:\Users\User\Downloads\final.pdf"
 
 reader = PdfReader(file_path)
 
